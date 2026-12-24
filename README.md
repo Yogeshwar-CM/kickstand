@@ -14,4 +14,4 @@ A bike brawler for the browser. Race down an invented monsoon coast, knock eight
 
 Everything runs in the page. Progress is saved in your own browser.
 
-Built with [three.js](https://threejs.org) (MIT, see `THREE-LICENSE.txt`).
+Built with [three.js](https://threejs.org) (MIT, see `LICENSE-three.txt`).

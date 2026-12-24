@@ -1,0 +1,7 @@
+Monsoon Knuckles
+Everything in the game itself is original: the riders, bikes, vehicles, places, signs, sounds and music were made for it.
+
+It uses one library:
+three.js r170 (three.module.min.js), copyright 2010-2024 three.js authors, MIT licence. Full text in LICENSE-three.txt.
+
+The menus ask Google Fonts for Baloo Thambi 2 (SIL Open Font License 1.1). The font file is not included here.

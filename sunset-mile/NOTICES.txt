@@ -1,0 +1,14 @@
+Monsoon Knuckles: Sunset Mile
+
+Everything on this road (the bike, clothes, buildings, signs, palms, sky, sea,
+light, textures and sounds) was made for this game, with these exceptions:
+
+- three.js, the drawing library. Copyright three.js authors. MIT licence, see
+  LICENSE-three.txt. It is bundled inside app.js.
+- The rider's body and face start from the MakeHuman base mesh and targets
+  and skin area masks (MakeHuman and MPFB projects, their assets are released
+  under CC0 1.0, public domain).
+- The lettering on shop signs and neon was drawn as pictures with Noto Sans Tamil
+  and Inter, both under the SIL Open Font License. No font files are included.
+
+Names of places, shops, bikes and riders are invented.

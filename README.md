@@ -4,6 +4,10 @@ A bike brawler for the browser. Race down an invented monsoon coast, knock eight
 
 **Play:** https://yogeshwar-cm.github.io/monsoon-knuckles/
 
+**Sunset Mile (preview of the new look):** https://yogeshwar-cm.github.io/monsoon-knuckles/sunset-mile/
+
+One street to ride freely, with three handling feels on keys 1, 2 and 3. It is about a 33 MB load.
+
 | | Keyboard | Phone |
 |---|---|---|
 | Ride | Arrow keys | Left thumb steers, gas is automatic |

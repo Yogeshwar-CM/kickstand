@@ -1,7 +1,19 @@
 Monsoon Knuckles
-Everything in the game itself is original: the riders, bikes, vehicles, places, signs, sounds and music were made for it.
 
-It uses one library:
-three.js r170 (three.module.min.js), copyright 2010-2024 three.js authors, MIT licence. Full text in LICENSE-three.txt.
+Everything in this game (the riders, bikes, traffic, clothes, buildings, signs,
+palms, cliffs, sky, sea, light, textures, sounds and music) was made for it,
+with these exceptions:
 
-The menus ask Google Fonts for Baloo Thambi 2 (SIL Open Font License 1.1). The font file is not included here.
+- three.js, the drawing library. Copyright three.js authors. MIT licence, see
+  LICENSE-three.txt. It is bundled inside app.js.
+- Anek Latin, the lettering in the menus. Copyright 2021 The Anek Project
+  Authors. SIL Open Font License 1.1, see LICENSE-anek.txt. The font file is
+  inside index.html.
+- The rider's body and face start from the MakeHuman base mesh and targets
+  and skin area masks (MakeHuman and MPFB projects, their assets are released
+  under CC0 1.0, public domain).
+- The lettering on shop signs and neon was drawn as pictures with Noto Sans Tamil
+  and Inter, both under the SIL Open Font License. No files of those fonts are
+  included.
+
+Names of places, shops, bikes and riders are invented.

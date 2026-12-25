@@ -1,21 +1,24 @@
 # Monsoon Knuckles
 
-A bike brawler for the browser. Race down an invented monsoon coast, knock eight rivals off their bikes, dodge the traffic and the highway patrol, and spend the prize money on something faster.
+A bike brawler for the browser. Nine riders, eleven kilometres of wet coast road at sunset, traffic coming both ways, and nobody keeping their hands to themselves.
 
 **Play:** https://yogeshwar-cm.github.io/monsoon-knuckles/
 
-**Sunset Mile (preview of the new look):** https://yogeshwar-cm.github.io/monsoon-knuckles/sunset-mile/
+- Three routes: Sunset Coast (11.4 km), Red Cliff Run (8.8 km) and Lamplight Dash (9 km).
+- Five bikes, five riders and three levels. Hard is hard.
+- Fall off, get up, win anyway. Your rivals miss buses, run wide and brawl with each other too.
 
-One street to ride freely, with three handling feels on keys 1, 2 and 3. It is about a 33 MB load.
+| | Keyboard | Phone | Gamepad |
+|---|---|---|---|
+| Steer | Left and right arrows | Slide the left thumb | Left stick |
+| Gas, brake | Up and down arrows | Gas is automatic, Brake button | RT, LT |
+| Punch, kick | X, C | Buttons | X, B |
+| Boost | Space | Button | A |
+| Camera, handling | V, F | Pause, then Settings | Y |
+| Pause | P | Button | Menu |
 
-| | Keyboard | Phone |
-|---|---|---|
-| Ride | Arrow keys | Left thumb steers, gas is automatic |
-| Hit | X | On-screen buttons |
-| Kick | C | On-screen buttons |
-| Boost | Space | On-screen buttons |
-| Pause | P | On-screen button |
+The first load is about 26 MB, and it needs a browser with WebGL 2. The detail drops by itself on slower machines, or set it under Settings.
 
-Everything runs in the page. Progress is saved in your own browser.
+Everything runs in the page. Your picks and best times are saved in your own browser.
 
-Built with [three.js](https://threejs.org) (MIT, see `LICENSE-three.txt`).
+Built with [three.js](https://threejs.org) (MIT). Notices for everything not made for the game are in `NOTICES.txt`.

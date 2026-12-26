@@ -1,12 +1,12 @@
 # Kickstand
 
-A bike brawler for the browser. Nine riders, eleven kilometres of wet coast road at sunset, traffic coming both ways, and nobody keeping their hands to themselves.
+A bike brawler for the browser. Nine riders, eleven kilometres of coast road, traffic coming both ways, and nobody keeping their hands to themselves.
 
 **Play:** https://yogeshwar-cm.github.io/kickstand/
 
-- Three routes: Sunset Coast (11.4 km), Red Cliff Run (8.8 km) and Lamplight Dash (9 km).
+- Three routes: Monsoon Coast (11.4 km), Red Cliff Run (8.8 km) and Harbour Dash (9 km), each in bright day or at sunset.
 - Five bikes, five riders and three levels. Hard is hard.
-- Fall off, get up, win anyway. Your rivals miss buses, run wide and brawl with each other too.
+- Fall off, get up, win anyway. Your rivals stay close, block, hit back and make mistakes too.
 
 | | Keyboard | Phone | Gamepad |
 |---|---|---|---|
@@ -17,7 +17,7 @@ A bike brawler for the browser. Nine riders, eleven kilometres of wet coast road
 | Camera, handling | V, F | Pause, then Settings | Y |
 | Pause | P | Button | Menu |
 
-The first load is about 26 MB, and it needs a browser with WebGL 2. The detail drops by itself on slower machines, or set it under Settings.
+The first load is about 22 MB, and it needs a browser with WebGL 2. The detail drops by itself on slower machines, or set it under Settings.
 
 Everything runs in the page, and your picks and best times stay in your own browser. Visits and race starts are counted with GoatCounter, with no cookies.
 

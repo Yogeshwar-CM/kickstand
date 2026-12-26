@@ -19,6 +19,6 @@ A bike brawler for the browser. Nine riders, eleven kilometres of wet coast road
 
 The first load is about 26 MB, and it needs a browser with WebGL 2. The detail drops by itself on slower machines, or set it under Settings.
 
-Everything runs in the page. Your picks and best times are saved in your own browser.
+Everything runs in the page, and your picks and best times stay in your own browser. Visits and race starts are counted with GoatCounter, with no cookies.
 
 Built with [three.js](https://threejs.org) (MIT). Notices for everything not made for the game are in `NOTICES.txt`.

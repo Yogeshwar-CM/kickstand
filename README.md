@@ -17,7 +17,7 @@ A bike brawler for the browser. Nine riders, eleven kilometres of coast road, tr
 | Camera, handling | V, F | Pause, then Settings | Y |
 | Pause | P | Button | Menu |
 
-The first load is about 26 MB, and it needs a browser with WebGL 2. The detail drops by itself on slower machines, or set it under Settings.
+The first load is about 30 MB, and it needs a browser with WebGL 2. The detail drops by itself on slower machines, or set it under Settings.
 
 Everything runs in the page, and your picks and best times stay in your own browser. Visits and race starts are counted with GoatCounter, with no cookies.
 

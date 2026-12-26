@@ -1,8 +1,8 @@
-# Monsoon Knuckles
+# Kickstand
 
 A bike brawler for the browser. Nine riders, eleven kilometres of wet coast road at sunset, traffic coming both ways, and nobody keeping their hands to themselves.
 
-**Play:** https://yogeshwar-cm.github.io/monsoon-knuckles/
+**Play:** https://yogeshwar-cm.github.io/kickstand/
 
 - Three routes: Sunset Coast (11.4 km), Red Cliff Run (8.8 km) and Lamplight Dash (9 km).
 - Five bikes, five riders and three levels. Hard is hard.

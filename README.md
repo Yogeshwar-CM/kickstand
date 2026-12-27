@@ -1,11 +1,14 @@
 # Kickstand
 
-A bike brawler for the browser. Nine riders, eleven kilometres of coast road, traffic coming both ways, and nobody keeping their hands to themselves.
+A bike brawler for the browser. Nine riders, ten coast roads, traffic coming both ways, a patrol bike behind you, and nobody keeping their hands to themselves.
 
 **Play:** https://yogeshwar-cm.github.io/kickstand/
 
-- Three routes: Monsoon Coast (11.4 km), Red Cliff Run (8.8 km) and Harbour Dash (9 km), each in bright day or at sunset.
-- Five bikes, five riders and three levels. Hard is hard.
+- A season of ten races on ten roads, 7 to 14 km each. Every race asks for a better place than the last, and the final has to be won.
+- Quick races on any of the ten roads, in bright day or at sunset.
+- Prize money for places, knock-offs and close passes. Spend it on five bikes and on tuning them.
+- Get caught by the patrol and you pay a fine.
+- Five riders and three levels. Hard is hard.
 - Fall off, get up, win anyway. Your rivals stay close, block, hit back and make mistakes too.
 
 | | Keyboard | Phone | Gamepad |
@@ -15,10 +18,11 @@ A bike brawler for the browser. Nine riders, eleven kilometres of coast road, tr
 | Punch, kick | X, C | Buttons | X, B |
 | Boost | Space | Button | A |
 | Camera, handling | V, F | Pause, then Settings | Y |
-| Pause | P | Button | Menu |
+| Pause | P or Esc | Button | Menu |
+| Menus | Arrows, Enter, Esc | Tap | Stick or cross, A, B |
 
-The first load is about 30 MB, and it needs a browser with WebGL 2. The detail drops by itself on slower machines, or set it under Settings.
+The first load is about 35 MB, and it needs a browser with WebGL 2. The detail drops by itself on slower machines, or set it under Settings.
 
-Everything runs in the page, and your picks and best times stay in your own browser. Visits and race starts are counted with GoatCounter, with no cookies.
+Everything runs in the page, and your picks, money and best times stay in your own browser. Visits and race starts are counted with GoatCounter, with no cookies.
 
 Built with [three.js](https://threejs.org) (MIT). Notices for everything not made for the game are in `NOTICES.txt`.
